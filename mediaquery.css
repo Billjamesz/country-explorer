@@ -1,0 +1,29 @@
+@media(max-width: 900px){
+    .country-grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 650px){
+    .country-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .controls{
+        flex-direction: column;
+    }
+
+    #search-input{
+        width: 100%;
+    }
+}
+
+@media(max-width: 450px){
+    .country-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .navbar h1{
+        font-size: 17px;
+    }
+}

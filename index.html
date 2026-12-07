@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <h1>Where in the world</h1>
+            <button id="theme-btn">Dark Mode</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="controls">
+            <input type="search" id="search-input"
+            placeholder="Search for a country...">
+
+            
+            <select id="region-filter">
+                <option value="">All Regions</option>
+                <option value="Africa">Africa</option>
+                <option value="America">America</option>
+                <option value="Europe">Europe</option>
+                <option value="Oceania">Oceania</option>
+            </select>
+
+            <select id="sort-filter">
+                <option value="">Sort by population</option>
+                <option value="high">Highest population</option>
+                <option value="low">Lowest population</option>
+            </select>
+        </section>
+        <p id="status-message">Loading countries...</p>
+        <section id="country-container">
+
+        </section>
+
+        <section id="country-details">
+            
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
